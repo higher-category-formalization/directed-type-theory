@@ -29,7 +29,7 @@ Here are actual adjunctions on $sD$. Write $c$ for constancy, $H$ for degree zer
 
 | name | $R$ | $L$ |
 |---|---|---|
-| flat | $cH$ | $c|-|$ |
+| flat | $cH$ | $c\lvert-\rvert$ |
 | sharp | $KH$ | $cH$ |
 | opposite | $r^*$ | $r^*$ |
 | twisted arrows | $j^*$ | left Kan extension along $j^{\mathrm{op}}$ |

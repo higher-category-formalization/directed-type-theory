@@ -26,7 +26,7 @@ The Phase II unified paper establishes general internal semantics in a Grothendi
 
 | Section | Notes | How to read it |
 | --- | ---: | --- |
-| [Unified paper and dependency guide](00-synthesis/index.md) | 2 | Read the unified Phase II paper first. The dependency map gives the acyclic proof order, concrete assumption tags, and Phase I replacement ledger. |
+| [Unified paper and dependency guide](00-synthesis/index.md) | 12 | Read Theorem 0.1 in synthesis first, then follow the ten GitHub math-safe synthesis chapters alongside the dependency and replacement map. |
 | [Internal infinity-topos semantics (3b)](01-topos/index.md) | 4 | Coherent directed type theory in a Grothendieck infinity-topos without external choice, vertex detection, or strict pullbacks, including internal comma products and the circle sheaf example. |
 | [Moving boundaries and coercions (S4)](02-boundaries/index.md) | 4 | Derived moving extension types, sharp criteria and obstructions for strict formation and markings, and coherent implicit coercions across competing derivations. |
 | [Dependent modal locks and reversal (S1)](03-locks/index.md) | 4 | Dependent modal substitution and elimination under outer lock words, individual direction reversal with obstructions and maximal corrections, and signed directed codes. |
