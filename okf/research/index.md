@@ -7,7 +7,7 @@ title: "Proof reuse in higher category theory"
 
 [Publication status and review guide](../../README.md) · Phase I research draft
 
-**[Read the integrated paper](00-program/integrated.md)** · [Proof dependencies](00-program/integration-map.md) · [Sources and editions](00-program/evidence-map.md)
+**[Read the integrated paper](00-program/integrated.md)** · [Proof dependencies](00-program/integration-map.md) · [Sources and editions](00-program/evidence-map.md) · [Phase II collection](../phase2/index.md)
 
 The central question is whether a proof preserves the **specified comparison map** when its language or model changes. For example, can individual limits produce a right Kan extension without already supplying a coherent family of choices?
 

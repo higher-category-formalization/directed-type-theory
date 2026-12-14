@@ -1,8 +1,12 @@
 ---
 type: index
-title: Directed type theory
+title: "Directed type theory"
 ---
 
 # Directed type theory
 
-[Research collection](research/index.md) · [Review guide](../README.md)
+**Phase II (current):** [Collection](phase2/index.md) · [Unified paper](phase2/00-synthesis/synthesis.md) · [Dependency map](phase2/00-synthesis/dependency-map.md)
+
+**Phase I (archived):** [Collection](research/index.md) · [Integrated paper](research/00-program/integrated.md)
+
+[Review guide](../README.md)
