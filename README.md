@@ -1,33 +1,31 @@
 # Directed type theory
 
-Can a directed dependent proof of a higher-categorical theorem—such as assembling a pointwise right Kan extension from local limits—be interpreted in a general Grothendieck infinity-topos without external choice or vertex detection, and extracted into model-independent infinity-cosmos theorems preserving the specified universal cells?
+Can a finite computational directed dependent type theory support strict substitution and moving boundaries, normalize and decide conversion, extract categorical proofs with designated universal cells from arbitrary directed derivations, and characterize its own directed geometric models by an internal-language equivalence?
 
-## Phase II (current draft)
+## Phase III (current draft — specification `8c97f8ab716bc372`)
 
-**[Read the unified Phase II paper](okf/phase2/00-synthesis/synthesis.md)** · [Browse Phase II collection](okf/phase2/index.md) · [Proof dependencies and Phase I replacements](okf/phase2/00-synthesis/dependency-map.md)
+**[Read Theorem VI (unified synthesis)](okf/phase3/08-synthesis/synthesis.md)** · [Browse Phase III collection](okf/phase3/index.md) · [Common specification](okf/phase3/00-specification/judgments.md) · [Five applications](okf/phase3/08-synthesis/applications.md) · [Dependency & replacement map](okf/phase3/08-synthesis/dependency-map.md)
 
-Phase II extends and generalizes Phase I along eight independently reviewed directions and a unified synthesis:
+Phase III integrates ten independently reviewed goals and a unified synthesis on one frozen specification:
 
-- **Internal infinity-topos semantics (`3b`)**: coherent directed interpretation over a Grothendieck infinity-topos without external witness choice, blanket vertex detection, or strict pullbacks ([topos](okf/phase2/01-topos/topos.md)), including a nonconstant circle-sheaf application with no global index object.
-- **Language extensions (`S4`, `S1`)**: derived and strict criteria for [moving boundaries and implicit coercions](okf/phase2/02-boundaries/boundaries.md), plus [dependent modal locks and individual direction reversal](okf/phase2/03-locks/locks.md) with explicit obstructions and maximal corrections.
-- **Diagram changes and higher witnesses (`S6`, `A5`, `A2`)**: bidirectional [cofinality / Quillen A](okf/phase2/04-cofinality/cofinality.md), [relative Kan extensions and general-square base change](okf/phase2/05-kan/kan.md), and exact path-space obstructions for [higher adjunction coherence](okf/phase2/06-adjunction/adjunction.md).
-- **Model-independent transfer and proof extraction (`3a`, `3c`)**: minimal-hypothesis [infinity-cosmos transfer](okf/phase2/07-cosmos/cosmos.md) and the [internal–external comparison and categorical proof-extraction bridge](okf/phase2/08-bridge/bridge.md) (Theorems I–V) demonstrated on Yoneda, cartesian transport, adjunctions, pointwise Kan extensions, and cofinality.
+- **Computational strict calculus (`core`, `strict`, `joint`, `normalization`, `checking`)**: finite annotated directed calculus `C1` ([judgments](okf/phase3/00-specification/judgments.md)), simultaneous split realization on elegant Reedy presheaves ([split-guards](okf/phase3/01-strictification/split-guards.md), [joint-actions](okf/phase3/01-strictification/joint-actions.md)), sieve-supported constructor separation ([separation](okf/phase3/02-metatheory/separation.md)), normalization and scoped canonicity ([normalization](okf/phase3/02-metatheory/normalization.md)), and terminating sound/complete core checking ([checking](okf/phase3/03-normalization/checking.md)).
+- **Coherent comparison (`comparison`)**: natural equivalence between localized strict interpretation and Phase II coherent semantics across all five applications ([localization](okf/phase3/04-comparison/localization.md), [competitors](okf/phase3/07-applications/competitors.md)).
+- **Substantive conservativity & effective extraction (`3c`: `conservativity`, `extraction`)**: elimination of intermediate universe, modal, and univalent reasoning on polarized diagram assertions ([relative-interpretation](okf/phase3/05-extraction/relative-interpretation.md), [opaque-codes](okf/phase3/05-extraction/opaque-codes.md)) and a terminating proof-extraction algorithm returning categorical proofs, used signatures, and comparison paths ([effective](okf/phase3/05-extraction/effective.md)).
+- **Directed internal language (`3d`: `relative`, `global`)**: fixed-ground and varying-ground internal-language equivalences for bounded geometric `C1` models ([recognition](okf/phase3/06-internal-language/recognition.md), [presentations](okf/phase3/06-internal-language/presentations.md), [total](okf/phase3/06-internal-language/total.md)), plus a uniformly bounded exhaustive elementary union theorem with an explicit wedge obstruction to unrestricted realization ([elementary](okf/phase3/06-internal-language/elementary.md)).
+
+## Phase II (general coherent semantics & infinity-cosmos bridge)
+
+**[Read Phase II Theorem 0.1](okf/phase2/00-synthesis/synthesis.md)** · [Browse Phase II collection](okf/phase2/index.md) · [Phase II dependency map](okf/phase2/00-synthesis/dependency-map.md)
+
+Grothendieck infinity-topos semantics without external witness choice or vertex detection (`3b`), model-independent infinity-cosmos transfer (`3a`), and the internal–external comparison bridge (`3c`), split into GitHub math-safe chapter pages.
 
 ## Phase I (archived baseline)
 
-**[Read the Phase I integrated paper](okf/research/00-program/integrated.md)** · [Browse Phase I collection](okf/research/index.md) · [Trace Phase I proofs](okf/research/00-program/integration-map.md) · [Check Phase I sources](okf/research/00-program/evidence-map.md)
-
-Phase I remains preserved as the archived split vertical Reedy baseline referenced by the Phase II replacement ledger.
+**[Read Phase I integrated paper](okf/research/00-program/integrated.md)** · [Browse Phase I collection](okf/research/index.md) · [Trace Phase I proofs](okf/research/00-program/integration-map.md) · [Check Phase I sources](okf/research/00-program/evidence-map.md)
 
 ## Status
 
-Both Phase I and Phase II are public research drafts generated and reviewed by AI agents. Independent human mathematical refereeing and machine verification remain open. Phase II internal semantics uses coherent (path-based) computation rather than raw syntactic strict conversion; unrestricted syntactic conservativity and the unrestricted directed internal-language theorem (`3d`) remain open. The papers do not certify the existing Rzk language or compiler.
-
-## How to review a claim
-
-1. Start from [Theorem 0.1](okf/phase2/00-synthesis/synthesis.md) and the acyclic proof order in [Appendix R / dependency-map](okf/phase2/00-synthesis/dependency-map.md).
-2. Check internal semantics ([3b](okf/phase2/01-topos/topos.md)) against categorical transfer ([3a](okf/phase2/07-cosmos/cosmos.md)) and extraction ([3c](okf/phase2/08-bridge/bridge.md)) on the specified comparison maps and designated counits.
-3. For concrete obstructions and scope limits, inspect [S4 strict/coercions](okf/phase2/02-boundaries/boundaries-strict.md), [S1 reversal](okf/phase2/03-locks/locks-reversal.md), [A2 lifts](okf/phase2/06-adjunction/adjunction-lifts.md), and [3a cotensor preservation](okf/phase2/07-cosmos/cosmos-applications.md).
+Phases I, II, and III are public research drafts generated and reviewed by independent AI agents. Independent human mathematical refereeing and machine verification remain open. Phase III uses classical sets, external choice for strict presentations, and finite inaccessible universe hierarchies; semantic univalence adds no conversion rule, checking requires annotated evidence choices, and unrestricted elementary realization fails by the proved wedge obstruction. The papers do not certify the existing Rzk compiler.
 
 ## Relation to HCFP
 

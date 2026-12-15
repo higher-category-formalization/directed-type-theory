@@ -7,7 +7,7 @@ title: "Phase II: General semantics, cosmos transfer and proof extraction"
 
 [Publication status and review guide](../../README.md) · Phase II research draft
 
-**[Read the unified paper](00-synthesis/synthesis.md)** · [Proof dependencies and replacements](00-synthesis/dependency-map.md) · [Phase I archive](../research/index.md)
+**[Read the unified paper](00-synthesis/synthesis.md)** · [Proof dependencies and replacements](00-synthesis/dependency-map.md) · [Phase III collection](../phase3/index.md) · [Phase I archive](../research/index.md)
 
 Phase II resolves the six open directions from Phase I and connects **internal infinity-topos semantics (3b)** with **model-independent infinity-cosmos transfer (3a)** through an explicit **internal–external comparison and categorical proof-extraction bridge (3c)**.
 
