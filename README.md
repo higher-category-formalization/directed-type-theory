@@ -25,6 +25,12 @@ An independent companion track leaving the frozen Phase III C1 specification (`8
 
 A companion algorithmic track on the unchanged frozen Phase III C1 calculus (`8c97f8ab716bc372`): replaces equality-proof enumeration in `N §9` / `K §2` with a concrete proof-producing directed NbE evaluator and restriction-aware readback ([conversion-machine](okf/algorithms/01-conversion/conversion-machine.md), [conversion-totality](okf/algorithms/01-conversion/conversion-totality.md), [conversion-interface](okf/algorithms/01-conversion/conversion-interface.md)), and replaces auxiliary proof search in `X §3`–`§5` with evidence-preserving direct extraction across the full certified `X1` domain ([extraction-realizers](okf/algorithms/02-extraction/extraction-realizers.md), [extraction-certificate](okf/algorithms/02-extraction/extraction-certificate.md)), validated independently by the non-circular explicit verifier.
 
+## Marked transfer & coherent promotion (specification `416eeb2270439cfe`)
+
+**[Read the Unified transfer theorem (synthesis)](okf/transfer/05-synthesis/synthesis.md)** · [Browse transfer collection](okf/transfer/index.md) · [Specifications](okf/transfer/00-specification/index.md) · [Dependency map](okf/transfer/05-synthesis/dependency-map.md)
+
+Connects frozen Phase III C1 (`8c97f8ab716bc372`), polarized extraction (`D/G/O/X`), and the direct covariant classifier $S'_i$: proves marked boundary transfer across $T \dashv E$ without observer locality and into $S'_i$ / `J1`–`J2` ([marked-comparison](okf/transfer/01-marked-transfer/marked-comparison.md), [classified-lifts](okf/transfer/01-marked-transfer/classified-lifts.md)), proves a general promotion theorem elevating mere / flat pointwise existence of universal objects to chosen coherent families via Rezk completeness and subterminal descent ([coherent-promotion](okf/transfer/02-coherent-promotion/coherent-promotion.md), [universal-constructions](okf/transfer/02-coherent-promotion/universal-constructions.md)), and upgrades four HCFP benchmark families—pointwise right Kan extensions, Quillen A/B, classified covariant Yoneda, and HA Ch. 1 stability ([applications](okf/transfer/04-applications/applications.md), [quillen](okf/transfer/04-applications/quillen.md), [stability](okf/transfer/04-applications/stability.md)).
+
 ## Phase II (general coherent semantics & infinity-cosmos bridge)
 
 **[Read Phase II Theorem 0.1](okf/phase2/00-synthesis/synthesis.md)** · [Browse Phase II collection](okf/phase2/index.md) · [Phase II dependency map](okf/phase2/00-synthesis/dependency-map.md)

@@ -7,6 +7,8 @@ title: "Directed type theory"
 
 **Phase III (current):** [Collection](phase3/index.md) · [Theorem VI (synthesis)](phase3/08-synthesis/synthesis.md) · [Specification](phase3/00-specification/judgments.md) · [Dependency map](phase3/08-synthesis/dependency-map.md)
 
+**Marked transfer & coherent promotion:** [Collection](transfer/index.md) · [Unified transfer theorem (synthesis)](transfer/05-synthesis/synthesis.md) · [Specifications](transfer/00-specification/index.md) · [Dependency map](transfer/05-synthesis/dependency-map.md)
+
 **C1 algorithms (companion track):** [Collection](algorithms/index.md) · [Theorem S (synthesis)](algorithms/03-synthesis/synthesis-calculus.md) · [Worked example](algorithms/03-synthesis/synthesis-example.md)
 
 **Tiny intervals (independent track):** [Collection](tiny/index.md) · [Construction theorem (synthesis)](tiny/05-synthesis/synthesis.md) · [Dependency map](tiny/05-synthesis/dependency-map.md)
