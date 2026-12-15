@@ -23,7 +23,7 @@ $$
 \mathrm{Sect}_D(X, B) \simeq \mathrm{Tm}_{C1}(X^s.\Psi, B^s).
 $$
 
-  - Arbitrary finite C1 derivations—including intermediate universes, modalities, univalence and internal logic—are eliminated on this fragment.
+  - Arbitrary finite C1 derivations—including intermediate universes, modalities, admissible extra hypotheses in $\Psi$ and internal C1 reasoning—are eliminated on this fragment (subject to the obstructions below: fixed code paths and local univalence data are not unconditionally erasable).
   - When free based path endpoints ($W$) are interleaved, G7 returns a diagram section $b$ over $W$ together with a C1 comparison path $q : \mathrm{Id}_{B^s}(b^s, t)$ computing to $\mathrm{refl}$ on the constant restriction $i^+$.
 - **Sharp obstructions** (`[05-extraction/relative-interpretation.md](../05-extraction/relative-interpretation.md)` G §§8–9; `[05-extraction/opaque-codes.md](../05-extraction/opaque-codes.md)` O §5): (1) free-endpoint paths cannot generally be erased to strict equality; (2) arbitrary fixed code paths and local univalence data cannot be erased; (3) forward/opaque computations cannot be erased unconditionally.
 
