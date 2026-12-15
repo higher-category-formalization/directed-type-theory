@@ -256,15 +256,17 @@ Read [08-synthesis/synthesis.md](synthesis.md) (VI), applications.md (VA) and [e
 
 ### Seven-file concordance
 
+This table describes the reviewed source snapshot. The last four files were placeholders at review time. The [reading guides](../00-specification/index.md) added later summarize the cited proofs and introduce no additional rules. The specification ID identifies the reviewed source snapshot. Cite the Git commit as well when referring to an edition.
+
 | Shared file | Content actually present | Consumers checked and supplying proofs |
 | --- | --- | --- |
 | judgments.md | Finite labeled judgments, both blocks, local variables, simultaneous lists, four letters, shapes, directed data and marked rules | Core structural sections 1-7 (unit at zero and explicit formation convention), C2a-c, strict T and S, joint J3, N and K. Used unchanged by L, D3 sharpening, G4, X1, R2-3 and B1-5. VI sections 1,3-4 and VA sections 2-7. |
 | equality-policy.md | Literal replacement, typed congruence, local false rule, ordered faces, forced evaluation, lifts and no eta | Core C2a Lemmas 4.1-4.2 and section 5, C2b Theorem 6.1, Corollary 6.2 and sections 7-8, C2c sections 1-3, structural section 7. S through J validate these equations. N, K, L Lemma 1.2, D3, G, O, X use the derived pattern rule. R and B compare the realizations without adding rules. VI sections 1-4. |
 | assumptions.md | Natural levels on finite trees, no resizing or internal selection, flat and directed modes, concrete test and signature | All ten entries. S section 1 and J1 section 1 specify the actual model and cardinal requirements. N section 1, G section 2, X1 use their own external arguments. L sections 1,5, A sections 1,7.1, R1 and B4 give the combined accounting in VI section 5. |
-| computation.md | Open topic heading, no independent rules | Core and normalization supply structural, C2a-c and N sections 1-10. Checking uses K sections 1-9. D3 and X1-6 use formed-input conversion or evidence-carrying checking, L counts the certificates. VI section 3. |
-| presentation.md | Open topic heading, no independent rules | Strict S sections 1-7 and S' sections 1-8, T, joint J1-3 and comparison L sections 1-6 supply the scope. Used in A, X sections 7-8, R1-5 and B1-5. VI section 4 and VA section 1. |
-| transfer.md | Open topic heading, no independent rules | Conservativity D sections 1-4, G1, G4, G7, G sections 8-9 and O1, extraction X1-6. Inputs from N, K and L as distinguished in sections 14-15 above. Used in X section 7, R5 and B5. VI sections 1-4 and VA sections 1-7. |
-| models.md | Open topic heading, no independent rules | Relative recognition R1-2, presentations R3a, R3-4 and R5. Global grounds B1-2, total B3, elementary B4, varying B5. Use S, J and L for presentations. Use A and X for comparison examples. VI sections 1,4-5 and VA. |
+| computation.md | Placeholder at review time, now accompanied by a reading guide | Core and normalization supply structural, C2a-c and N sections 1-10. Checking uses K sections 1-9. D3 and X1-6 use formed-input conversion or evidence-carrying checking, L counts the certificates. VI section 3. |
+| presentation.md | Placeholder at review time, now accompanied by a reading guide | Strict S sections 1-7 and S' sections 1-8, T, joint J1-3 and comparison L sections 1-6 supply the scope. Used in A, X sections 7-8, R1-5 and B1-5. VI section 4 and VA section 1. |
+| transfer.md | Placeholder at review time, now accompanied by a reading guide | Conservativity D sections 1-4, G1, G4, G7, G sections 8-9 and O1, extraction X1-6. Inputs from N, K and L as distinguished in sections 14-15 above. Used in X section 7, R5 and B5. VI sections 1-4 and VA sections 1-7. |
+| models.md | Placeholder at review time, now accompanied by a reading guide | Relative recognition R1-2, presentations R3a, R3-4 and R5. Global grounds B1-2, total B3, elementary B4, varying B5. Use S, J and L for presentations. Use A and X for comparison examples. VI sections 1,4-5 and VA. |
 
 The four topic headings supply no premise. Their mathematical content is in the indicated papers. Editing them to duplicate the results would change the common version. The only new consumer is VI. No reviewed proof was found to require a rule change or reopening.
 

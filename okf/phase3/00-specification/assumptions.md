@@ -1,6 +1,6 @@
 ---
 type: research-note
-title: "Shared size conventions, model hypotheses, choice, points, classifiers and logical assumptions"
+title: "Reviewed rules · Shared size conventions, model hypotheses, choice, points, classifiers and logical assumptions"
 ---
 
 [Phase III](../index.md) · [Common specification (8c97f8ab716bc372)](index.md) · Next → [computation](computation.md)

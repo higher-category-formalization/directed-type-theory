@@ -1,6 +1,6 @@
 ---
 type: research-note
-title: "Common syntax, contexts, judgments, substitutions, locks, formation and inference rules"
+title: "Reviewed rules · Common syntax, contexts, judgments, substitutions, locks, formation and inference rules"
 ---
 
 [Phase III](../index.md) · [Common specification (8c97f8ab716bc372)](index.md) · Next → [equality-policy](equality-policy.md)
