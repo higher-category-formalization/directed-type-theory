@@ -28,7 +28,7 @@ All ten Phase III research entries and final synthesis (Theorem VI) passed indep
 | Section | Notes | How to read it |
 | --- | ---: | --- |
 | [Unified synthesis, applications and dependency guide](08-synthesis/index.md) | 5 | Start with Theorem VI in synthesis, then follow the five competitor applications, the acyclic dependency and replacement map, and the source audits. |
-| [Common specification (8c97f8ab716bc372)](00-specification/index.md) | 7 | Shared syntax, judgments, equality policy, assumptions, and interface outlines frozen across all ten Phase III goals and synthesis. |
+| [Common specification (8c97f8ab716bc372)](00-specification/index.md) | 7 | Judgments, equality policy and assumptions define the reviewed C1 rules. The other four pages are later explanatory guides. The Git revision identifies this reading edition. |
 | [Split strictification and joint model (S I.1–4)](01-strictification/index.md) | 6 | Split comprehension, simultaneous moving and marked guard conditions, derived comparisons, and joint realization of locks, reversal, classifiers and coercions. |
 | [Core metatheory and normalization (S II.1–3)](02-metatheory/index.md) | 7 | Structural rules, typed conversion, sieve-supported constructor separation, overlap/moving examples, and full normalization with scoped canonicity. |
 | [Core checking and elaboration (S II.4)](03-normalization/index.md) | 2 | Terminating, sound, and complete annotated core checking and conversion algorithms with separate elaboration guarantees. |

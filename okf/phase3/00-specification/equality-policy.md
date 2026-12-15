@@ -1,6 +1,6 @@
 ---
 type: research-note
-title: "Judgmental equations, propositional equality and coherent equivalences for each rule"
+title: "Reviewed rules · Judgmental equations, propositional equality and coherent equivalences for each rule"
 ---
 
 [Phase III](../index.md) · [Common specification (8c97f8ab716bc372)](index.md) · Next → [assumptions](assumptions.md)
