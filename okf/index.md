@@ -7,6 +7,8 @@ title: "Directed type theory"
 
 **Phase III (current):** [Collection](phase3/index.md) · [Theorem VI (synthesis)](phase3/08-synthesis/synthesis.md) · [Specification](phase3/00-specification/judgments.md) · [Dependency map](phase3/08-synthesis/dependency-map.md)
 
+**Tiny intervals (independent track):** [Collection](tiny/index.md) · [Construction theorem (synthesis)](tiny/05-synthesis/synthesis.md) · [Dependency map](tiny/05-synthesis/dependency-map.md)
+
 **Phase II:** [Collection](phase2/index.md) · [Unified paper](phase2/00-synthesis/synthesis.md) · [Dependency map](phase2/00-synthesis/dependency-map.md)
 
 **Phase I (archived):** [Collection](research/index.md) · [Integrated paper](research/00-program/integrated.md)
