@@ -2,52 +2,107 @@
 
 Can a finite computational directed dependent type theory support strict substitution and moving boundaries, normalize and decide conversion, extract categorical proofs with designated universal cells from arbitrary directed derivations, and characterize its own directed geometric models by an internal-language equivalence?
 
-## Phase III (current draft — specification `8c97f8ab716bc372`)
+## Overview
 
-**[Read Theorem VI (unified synthesis)](okf/phase3/08-synthesis/synthesis.md)** · [Browse Phase III collection](okf/phase3/index.md) · [Common specification](okf/phase3/00-specification/judgments.md) · [Five applications](okf/phase3/08-synthesis/applications.md) · [Dependency & replacement map](okf/phase3/08-synthesis/dependency-map.md)
+The core result is **Phase III**, whose finite annotated directed calculus **C1** is frozen at specification `8c97f8ab716bc372`. Six companion tracks build on C1 without modifying it. The first two strengthen C1 itself. The other four extend it towards *Higher Topos Theory* (HTT) and *Higher Algebra* (HA).
 
-The specification ID identifies the seven source files at review time. The [specification index](okf/phase3/00-specification/index.md) distinguishes the three rule documents from four later reading guides. Cite a Git commit to identify an edition. All ten goals and the synthesis received independent AI review.
+| Track | Specification | Entry point | Scope |
+|---|---|---|---|
+| Phase III | `8c97f8ab716bc372` | [Theorem VI](okf/phase3/08-synthesis/synthesis.md) | C1: strictification, normalization, conservativity, extraction, internal language |
+| Tiny intervals | `23b28d8e6b81d5cc` | [Construction theorem](okf/tiny/05-synthesis/synthesis.md) | Tiny exponentials, directed univalence, powered-lock extension |
+| C1 algorithms | `6b5ad07df004fc34` | [Theorem S](okf/algorithms/03-synthesis/synthesis-calculus.md) | Search-free NbE conversion and evidence-preserving extraction |
+| Marked transfer | `416eeb2270439cfe` | [Unified transfer theorem](okf/transfer/05-synthesis/synthesis.md) | Boundary transfer and coherent promotion of universal objects |
+| Cat_∞ universe | `d0a4379b7c9c3d7f` | [Composite theorem](okf/cat-universe/05-synthesis/synthesis.md) | Cocartesian classifier, straightening, HTT/HA gateways |
+| Presentability | `f9b4df4861705588` | [Integrated theorem](okf/presentability/05-synthesis/synthesis.md) | HTT Ch. 5–6: κ-smallness, presentability, ∞-topoi |
+| ∞-operads | `e6a937e507cedaf8` | [Composite theorem](okf/operads/05-synthesis/synthesis.md) | HA Ch. 2–4: operads over $\mathrm{Fin}_*$, algebras, Day convolution |
 
-- **Computational strict calculus (`core`, `strict`, `joint`, `normalization`, `checking`)**: finite annotated directed calculus `C1` ([judgments](okf/phase3/00-specification/judgments.md)), simultaneous split realization on elegant Reedy presheaves ([split-guards](okf/phase3/01-strictification/split-guards.md), [joint-actions](okf/phase3/01-strictification/joint-actions.md)), sieve-supported constructor separation ([separation](okf/phase3/02-metatheory/separation.md)), normalization and scoped canonicity ([normalization](okf/phase3/02-metatheory/normalization.md)), and terminating sound/complete core checking ([checking](okf/phase3/03-normalization/checking.md)).
-- **Coherent comparison (`comparison`)**: natural equivalence between localized strict interpretation and Phase II coherent semantics across all five applications ([localization](okf/phase3/04-comparison/localization.md), [competitors](okf/phase3/07-applications/competitors.md)).
-- **Substantive conservativity & effective extraction (`3c`: `conservativity`, `extraction`)**: elimination of intermediate universe, modal, and univalent reasoning on polarized diagram assertions ([relative-interpretation](okf/phase3/05-extraction/relative-interpretation.md), [opaque-codes](okf/phase3/05-extraction/opaque-codes.md)) and a terminating proof-extraction algorithm returning categorical proofs, used signatures, and comparison paths ([effective](okf/phase3/05-extraction/effective.md)).
-- **Directed internal language (`3d`: `relative`, `global`)**: fixed-ground and varying-ground internal-language equivalences for bounded geometric `C1` models ([recognition](okf/phase3/06-internal-language/recognition.md), [presentations](okf/phase3/06-internal-language/presentations.md), [total](okf/phase3/06-internal-language/total.md)), plus a uniformly bounded exhaustive elementary union theorem with an explicit wedge obstruction to unrestricted realization ([elementary](okf/phase3/06-internal-language/elementary.md)).
+**How to cite.** A specification ID identifies a track's source files at review time. Cite a Git commit to identify an edition. Each track's specification index separates its rule documents from later reading guides; for Phase III see the [specification index](okf/phase3/00-specification/index.md).
 
-## Tiny intervals & directed univalence (independent track — specification `23b28d8e6b81d5cc`)
+## Phase III — the C1 calculus
 
-**[Read the Construction theorem (synthesis)](okf/tiny/05-synthesis/synthesis.md)** · [Browse tiny-interval collection](okf/tiny/index.md) · [Dependency & assumption map](okf/tiny/05-synthesis/dependency-map.md)
+[Browse collection](okf/phase3/index.md) · [Common specification](okf/phase3/00-specification/judgments.md) · [Five applications](okf/phase3/08-synthesis/applications.md) · [Dependency & replacement map](okf/phase3/08-synthesis/dependency-map.md)
 
-An independent companion track leaving the frozen Phase III C1 specification (`8c97f8ab716bc372`) untouched: exact retract criteria for tiny exponentials across simplicial, cubical and finite-poset sites ([probes](okf/tiny/01-obstructions/probes.md)), arbitrary-base covariance equivalence with or without tininess ([space-reflection](okf/tiny/02-models/space-reflection.md)), stratified directed univalence and Rezk completeness comparing tiny transposition against direct descent ([stratified-classifiers](okf/tiny/02-models/stratified-classifiers.md), [directed-gluing](okf/tiny/02-models/directed-gluing.md)), a conservative powered-lock extension of C1 with normalization and split realization ([powered-lock](okf/tiny/03-calculus/powered-lock.md), [split-realization](okf/tiny/03-calculus/split-realization.md)), and a stratified audit of triangulated axioms (`rar`, canonical discreteness, conditional `dirglue`, `S-is-rezk-II`) ([triangulated-audit](okf/tiny/04-hcfp/triangulated-audit.md), [glue-audit](okf/tiny/04-hcfp/glue-audit.md)).
+All ten goals and the synthesis received independent AI review.
 
-## C1 algorithms (search-free NbE & evidence-preserving extraction — specification `6b5ad07df004fc34`)
+1. **Strict calculus and its metatheory** (`core`, `strict`, `joint`, `normalization`, `checking`)
+   - The calculus C1: [judgments](okf/phase3/00-specification/judgments.md)
+   - Simultaneous split realization on elegant Reedy presheaves: [split-guards](okf/phase3/01-strictification/split-guards.md), [joint-actions](okf/phase3/01-strictification/joint-actions.md)
+   - Sieve-supported constructor separation: [separation](okf/phase3/02-metatheory/separation.md)
+   - Normalization and scoped canonicity: [normalization](okf/phase3/02-metatheory/normalization.md)
+   - Terminating, sound and complete core checking: [checking](okf/phase3/03-normalization/checking.md)
+2. **Coherent comparison** (`comparison`): natural equivalence between localized strict interpretation and Phase II coherent semantics across all five applications — [localization](okf/phase3/04-comparison/localization.md), [competitors](okf/phase3/07-applications/competitors.md)
+3. **Conservativity and extraction** (`3c`: `conservativity`, `extraction`)
+   - Elimination of intermediate universe, modal and univalent reasoning on polarized diagram assertions: [relative-interpretation](okf/phase3/05-extraction/relative-interpretation.md), [opaque-codes](okf/phase3/05-extraction/opaque-codes.md)
+   - Terminating extraction returning categorical proofs, used signatures and comparison paths: [effective](okf/phase3/05-extraction/effective.md)
+4. **Directed internal language** (`3d`: `relative`, `global`)
+   - Fixed-ground and varying-ground equivalences for bounded geometric C1 models: [recognition](okf/phase3/06-internal-language/recognition.md), [presentations](okf/phase3/06-internal-language/presentations.md), [total](okf/phase3/06-internal-language/total.md)
+   - Uniformly bounded elementary union theorem, with an explicit wedge obstruction to unrestricted realization: [elementary](okf/phase3/06-internal-language/elementary.md)
 
-**[Read Theorem S (integrated calculus)](okf/algorithms/03-synthesis/synthesis-calculus.md)** · [Browse C1 algorithms collection](okf/algorithms/index.md) · [Execution order](okf/algorithms/03-synthesis/synthesis-execution.md) · [Joint worked example](okf/algorithms/03-synthesis/synthesis-example.md)
+## Companion tracks on C1
 
-A companion algorithmic track on the unchanged frozen Phase III C1 calculus (`8c97f8ab716bc372`): replaces equality-proof enumeration in `N §9` / `K §2` with a concrete proof-producing directed NbE evaluator and restriction-aware readback ([conversion-machine](okf/algorithms/01-conversion/conversion-machine.md), [conversion-totality](okf/algorithms/01-conversion/conversion-totality.md), [conversion-interface](okf/algorithms/01-conversion/conversion-interface.md)), and replaces auxiliary proof search in `X §3`–`§5` with evidence-preserving direct extraction across the full certified `X1` domain ([extraction-realizers](okf/algorithms/02-extraction/extraction-realizers.md), [extraction-certificate](okf/algorithms/02-extraction/extraction-certificate.md)), validated independently by the non-circular explicit verifier.
+### Tiny intervals & directed univalence
 
-## Marked transfer & coherent promotion (specification `416eeb2270439cfe`)
+[Browse collection](okf/tiny/index.md) · [Dependency & assumption map](okf/tiny/05-synthesis/dependency-map.md)
 
-**[Read the Unified transfer theorem (synthesis)](okf/transfer/05-synthesis/synthesis.md)** · [Browse transfer collection](okf/transfer/index.md) · [Specifications](okf/transfer/00-specification/index.md) · [Dependency map](okf/transfer/05-synthesis/dependency-map.md)
+- Exact retract criteria for tiny exponentials over simplicial, cubical and finite-poset sites: [probes](okf/tiny/01-obstructions/probes.md)
+- Covariance equivalence over arbitrary bases, with or without tininess: [space-reflection](okf/tiny/02-models/space-reflection.md)
+- Stratified directed univalence and Rezk completeness, comparing tiny transposition with direct descent: [stratified-classifiers](okf/tiny/02-models/stratified-classifiers.md), [directed-gluing](okf/tiny/02-models/directed-gluing.md)
+- Conservative powered-lock extension of C1 with normalization and split realization: [powered-lock](okf/tiny/03-calculus/powered-lock.md), [split-realization](okf/tiny/03-calculus/split-realization.md)
+- Stratified audit of the triangulated axioms (`rar`, canonical discreteness, conditional `dirglue`, `S-is-rezk-II`): [triangulated-audit](okf/tiny/04-hcfp/triangulated-audit.md), [glue-audit](okf/tiny/04-hcfp/glue-audit.md)
 
-Connects frozen Phase III C1 (`8c97f8ab716bc372`), polarized extraction (`D/G/O/X`), and the direct covariant classifier $S'_i$: proves marked boundary transfer across $T \dashv E$ without observer locality and into $S'_i$ / `J1`–`J2` ([marked-comparison](okf/transfer/01-marked-transfer/marked-comparison.md), [classified-lifts](okf/transfer/01-marked-transfer/classified-lifts.md)), proves a general promotion theorem elevating mere / flat pointwise existence of universal objects to chosen coherent families via Rezk completeness and subterminal descent ([coherent-promotion](okf/transfer/02-coherent-promotion/coherent-promotion.md), [universal-constructions](okf/transfer/02-coherent-promotion/universal-constructions.md)), and upgrades four HCFP benchmark families—pointwise right Kan extensions, Quillen A/B, classified covariant Yoneda, and HA Ch. 1 stability ([applications](okf/transfer/04-applications/applications.md), [quillen](okf/transfer/04-applications/quillen.md), [stability](okf/transfer/04-applications/stability.md)).
+### C1 algorithms
 
-## Cat_infty internal universe, straightening & HTT/HA gateways (specification `d0a4379b7c9c3d7f`)
+[Browse collection](okf/algorithms/index.md) · [Execution order](okf/algorithms/03-synthesis/synthesis-execution.md) · [Joint worked example](okf/algorithms/03-synthesis/synthesis-example.md)
 
-**[Read the Composite theorem (synthesis)](okf/cat-universe/05-synthesis/synthesis.md)** · [Browse Cat_infty collection](okf/cat-universe/index.md) · [Specifications](okf/cat-universe/00-specification/index.md) · [Dependency map](okf/cat-universe/05-synthesis/dependency-map.md)
+- **Conversion** — replaces equality-proof enumeration in `N §9` / `K §2` with a proof-producing directed NbE evaluator and restriction-aware readback: [conversion-machine](okf/algorithms/01-conversion/conversion-machine.md), [conversion-totality](okf/algorithms/01-conversion/conversion-totality.md), [conversion-interface](okf/algorithms/01-conversion/conversion-interface.md)
+- **Extraction** — replaces auxiliary proof search in `X §3`–`§5` with direct extraction over the full certified `X1` domain: [extraction-realizers](okf/algorithms/02-extraction/extraction-realizers.md), [extraction-certificate](okf/algorithms/02-extraction/extraction-certificate.md)
+- Both are checked independently by the non-circular explicit verifier.
 
-Extends the direct-classifier and change-of-mode framework to small cocartesian fibrations without modifying frozen Phase III C1 (`8c97f8ab716bc372`): indexed cocartesian reflection across $T \dashv E$ with full transformation categories and the sharp lattice site criterion ([cocartesian-reflection](okf/cat-universe/01-cocart-reflection/cocartesian-reflection.md), [nonlattice-sites](okf/cat-universe/01-cocart-reflection/nonlattice-sites.md)), the stratified non-tiny complete Segal classifier $\mathrm{Cat}'_i$ and diagram straightening ([direct-classifier](okf/cat-universe/02-cat-classifier/direct-classifier.md), [poset-straightening](okf/cat-universe/02-cat-classifier/poset-straightening.md)), marked partial cocartesian transfer into frozen C1 ([marked-straightening](okf/cat-universe/03-marked-straightening/marked-straightening.md), [split-extraction](okf/cat-universe/03-marked-straightening/split-extraction.md)), and both downstream gateways—small-base presentability/topos theorems for HTT Ch. 5–6 ([fiberwise-colimits](okf/cat-universe/04-gateways/fiberwise-colimits.md), [small-base-sections](okf/cat-universe/04-gateways/small-base-sections.md)) and the active envelope $W(A)$ over inert-marked $\mathrm{Fin}_*$ for HA Ch. 2 ([inert-envelope](okf/cat-universe/04-gateways/inert-envelope.md)).
+### Marked transfer & coherent promotion
 
-## Presentability, $\kappa$-smallness & $\infty$-topoi (HTT Ch. 5–6 — specification `f9b4df4861705588`)
+[Browse collection](okf/transfer/index.md) · [Specifications](okf/transfer/00-specification/index.md) · [Dependency map](okf/transfer/05-synthesis/dependency-map.md)
 
-**[Read the Integrated theorem (synthesis)](okf/presentability/05-synthesis/synthesis.md)** · [Compact comparison (I1–I3)](okf/presentability/05-synthesis/compact-comparison.md) · [Browse presentability collection](okf/presentability/index.md) · [Specifications](okf/presentability/00-specification/index.md) · [Dependency map](okf/presentability/05-synthesis/dependency-map.md)
+Connects C1, polarized extraction (`D/G/O/X`) and the direct covariant classifier $S'_i$.
 
-Builds the hybrid synthetic/analytic bridge for HTT Ch. 5–6 without modifying frozen Phase III C1 (`8c97f8ab716bc372`): external cardinal contracts matching Lean HTT 5.3 predicates, $\mathrm{Ind}_\kappa$ universal property and marked-section vertex compactness ([filtered-ind](okf/presentability/01-kappa-smallness/filtered-ind.md), [marked-ranks](okf/presentability/01-kappa-smallness/marked-ranks.md)), small-list reflective localizations, presentability recognition, both Adjoint Functor Theorems and $\mathrm{Pr}^L_i / \mathrm{Pr}^R_i$ bounds ([presentations](okf/presentability/02-presentability/presentations.md), [adjoints](okf/presentability/02-presentability/adjoints.md)), Giraud equivalence, stratified relative $\kappa$-compact object classifiers without resizing and the compact-diagram comparison criterion ([giraud](okf/presentability/03-topoi-classifiers/giraud.md), [classifiers](okf/presentability/03-topoi-classifiers/classifiers.md), [compact-comparison](okf/presentability/05-synthesis/compact-comparison.md)), and non-cumulative Lean cardinal-universe stacks plus finite-height ($h \ge \max(n+1, p)$) split transfer ([cardinal-data](okf/presentability/04-c1-bridge/cardinal-data.md), [split-transfer](okf/presentability/04-c1-bridge/split-transfer.md), [integrated-examples](okf/presentability/05-synthesis/integrated-examples.md)).
+- Marked boundary transfer across $T \dashv E$ without observer locality, and into $S'_i$ / `J1`–`J2`: [marked-comparison](okf/transfer/01-marked-transfer/marked-comparison.md), [classified-lifts](okf/transfer/01-marked-transfer/classified-lifts.md)
+- Promotion of mere or flat pointwise existence of universal objects to chosen coherent families, via Rezk completeness and subterminal descent: [coherent-promotion](okf/transfer/02-coherent-promotion/coherent-promotion.md), [universal-constructions](okf/transfer/02-coherent-promotion/universal-constructions.md)
+- Upgrades of four HCFP benchmark families: pointwise right Kan extensions, Quillen A/B, classified covariant Yoneda and HA Ch. 1 stability — [applications](okf/transfer/04-applications/applications.md), [quillen](okf/transfer/04-applications/quillen.md), [stability](okf/transfer/04-applications/stability.md)
 
-## Infinity-operads, $\mathrm{Fin}_*$ & Higher Algebra (HA Ch. 2–4 — specification `e6a937e507cedaf8`)
+## Towards HTT and HA
 
-**[Read the Composite theorem (synthesis)](okf/operads/05-synthesis/synthesis.md)** · [Browse operads collection](okf/operads/index.md) · [Specifications](okf/operads/00-specification/index.md) · [Dependency map](okf/operads/05-synthesis/dependency-map.md)
+### Cat_∞ internal universe, straightening & gateways
 
-Builds the marked partial cocartesian and frozen-C1 bridge for HA Ch. 2–4 without modifying frozen Phase III C1 (`8c97f8ab716bc372`): Lurie $\infty$-operad codes over $\mathrm{Fin}_*$ with sharp substitution and fold criteria ([operadic-codes](okf/operads/01-operadic-codes/operadic-codes.md)), relative active envelopes $W_R(A)$, exact base-change slice criteria, operadic left Kan extensions and Day convolution norms $N_P(C,D)$ ([relative-envelopes](okf/operads/02-relative-envelopes/relative-envelopes.md), [operadic-extensions](okf/operads/02-relative-envelopes/operadic-extensions.md), [day-convolution](okf/operads/02-relative-envelopes/day-convolution.md)), algebra limits, sifted/active colimits, free algebras and Barr–Beck–Lurie monadicity ([algebra-cones](okf/operads/03-algebras-colimits/algebra-cones.md), [free-algebras](okf/operads/03-algebras-colimits/free-algebras.md)), and finite-height ($h \ge \max(n+1, p)$) split C1 transfer with HA Ch. 2–3 quasicategory dictionary examples ([split-operadic-transfer](okf/operads/04-c1-operadic-transfer/split-operadic-transfer.md), [model-dictionary](okf/operads/04-c1-operadic-transfer/model-dictionary.md)).
+[Browse collection](okf/cat-universe/index.md) · [Specifications](okf/cat-universe/00-specification/index.md) · [Dependency map](okf/cat-universe/05-synthesis/dependency-map.md)
+
+Extends the direct-classifier and change-of-mode framework to small cocartesian fibrations.
+
+- Indexed cocartesian reflection across $T \dashv E$, with full transformation categories and a sharp lattice-site criterion: [cocartesian-reflection](okf/cat-universe/01-cocart-reflection/cocartesian-reflection.md), [nonlattice-sites](okf/cat-universe/01-cocart-reflection/nonlattice-sites.md)
+- Stratified non-tiny complete Segal classifier $\mathrm{Cat}'_i$ and diagram straightening: [direct-classifier](okf/cat-universe/02-cat-classifier/direct-classifier.md), [poset-straightening](okf/cat-universe/02-cat-classifier/poset-straightening.md)
+- Marked partial cocartesian transfer into C1: [marked-straightening](okf/cat-universe/03-marked-straightening/marked-straightening.md), [split-extraction](okf/cat-universe/03-marked-straightening/split-extraction.md)
+- **HTT Ch. 5–6 gateway**: small-base presentability and topos theorems — [fiberwise-colimits](okf/cat-universe/04-gateways/fiberwise-colimits.md), [small-base-sections](okf/cat-universe/04-gateways/small-base-sections.md)
+- **HA Ch. 2 gateway**: the active envelope $W(A)$ over inert-marked $\mathrm{Fin}_*$ — [inert-envelope](okf/cat-universe/04-gateways/inert-envelope.md)
+
+### Presentability, κ-smallness & ∞-topoi (HTT Ch. 5–6)
+
+[Browse collection](okf/presentability/index.md) · [Specifications](okf/presentability/00-specification/index.md) · [Dependency map](okf/presentability/05-synthesis/dependency-map.md) · [Compact comparison (I1–I3)](okf/presentability/05-synthesis/compact-comparison.md)
+
+Builds a hybrid synthetic/analytic bridge.
+
+1. **κ-smallness**: external cardinal contracts matching the Lean HTT 5.3 predicates, the universal property of $\mathrm{Ind}_\kappa$, and vertex compactness of marked sections — [filtered-ind](okf/presentability/01-kappa-smallness/filtered-ind.md), [marked-ranks](okf/presentability/01-kappa-smallness/marked-ranks.md)
+2. **Presentability**: small-list reflective localizations, presentability recognition, both Adjoint Functor Theorems, and $\mathrm{Pr}^L_i / \mathrm{Pr}^R_i$ bounds — [presentations](okf/presentability/02-presentability/presentations.md), [adjoints](okf/presentability/02-presentability/adjoints.md)
+3. **∞-topoi**: Giraud equivalence, stratified relative κ-compact object classifiers without resizing, and the compact-diagram comparison criterion — [giraud](okf/presentability/03-topoi-classifiers/giraud.md), [classifiers](okf/presentability/03-topoi-classifiers/classifiers.md), [compact-comparison](okf/presentability/05-synthesis/compact-comparison.md)
+4. **C1 bridge**: non-cumulative Lean cardinal-universe stacks and finite-height split transfer ($h \ge \max(n+1, p)$) — [cardinal-data](okf/presentability/04-c1-bridge/cardinal-data.md), [split-transfer](okf/presentability/04-c1-bridge/split-transfer.md), [integrated-examples](okf/presentability/05-synthesis/integrated-examples.md)
+
+### ∞-operads, $\mathrm{Fin}_*$ & Higher Algebra (HA Ch. 2–4)
+
+[Browse collection](okf/operads/index.md) · [Specifications](okf/operads/00-specification/index.md) · [Dependency map](okf/operads/05-synthesis/dependency-map.md)
+
+Builds the bridge from marked partial cocartesian fibrations to C1.
+
+1. **Operadic codes**: Lurie ∞-operad codes over $\mathrm{Fin}_*$ with sharp substitution and fold criteria — [operadic-codes](okf/operads/01-operadic-codes/operadic-codes.md)
+2. **Envelopes and extensions**: relative active envelopes $W_R(A)$, exact base-change slice criteria, operadic left Kan extensions and Day convolution norms $N_P(C,D)$ — [relative-envelopes](okf/operads/02-relative-envelopes/relative-envelopes.md), [operadic-extensions](okf/operads/02-relative-envelopes/operadic-extensions.md), [day-convolution](okf/operads/02-relative-envelopes/day-convolution.md)
+3. **Algebras**: limits of algebras, sifted and active colimits, free algebras and Barr–Beck–Lurie monadicity — [algebra-cones](okf/operads/03-algebras-colimits/algebra-cones.md), [free-algebras](okf/operads/03-algebras-colimits/free-algebras.md)
+4. **C1 transfer**: finite-height split transfer ($h \ge \max(n+1, p)$) with dictionary examples from HA Ch. 2–3 quasicategories — [split-operadic-transfer](okf/operads/04-c1-operadic-transfer/split-operadic-transfer.md), [model-dictionary](okf/operads/04-c1-operadic-transfer/model-dictionary.md)
 
 ## Phase II (general coherent semantics & infinity-cosmos bridge)
 
