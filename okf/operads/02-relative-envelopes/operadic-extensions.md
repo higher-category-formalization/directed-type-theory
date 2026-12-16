@@ -1,0 +1,80 @@
+---
+type: research-note
+title: "Computing operadic left Kan extensions on relative envelopes"
+---
+
+[Infinity-operads & HA](../index.md) · [Relative envelopes, operadic left Kan extensions and Day convolution (E1–E10, EN1–EN4)](index.md) · Next → [day-convolution](day-convolution.md)
+
+# Computing operadic left Kan extensions on relative envelopes
+
+**Assumption tags for E5–E7 including all claims, proofs and examples.** **External choice** permits classical small presentations, categorical fibration replacements and model factorizations. No internal cleavage. **Vertex detection** uses Stage 3 G1 and V1–V4 on chains or relatively local reconstructions, K1–K4 and the cited quasicategory lifting theorems. **Strict pullbacks** are absent in the invariant statements. In models use fibrant targets over the base, right fibrations for slices, and explicit cylinder replacements. **Universe hierarchy / resizing** uses the bounds of E1. For precision let $\kappa$ be the inaccessible small bound at $i$, take $A,P$ small there, and allow $O,D$ small at a common height $l\ge i$. Functor categories here are at $l$, codes at $l+1$, contexts at least there with room above, classifier codes at $l+2$. Countably iterated horn attachments, finite cones, comma objects and families of maps of the indicated small shapes respect these bounds. No resizing. **Inert/active** uses OP1–OP4, $B=\mathrm{Fin}_*$ in the complete nerve convention, and the active subcategory convention of 02. **Presentability** is unused. Each colimit premise is specified below.
+
+## E5. Index and gluing theorem
+
+Let $A\to P\to O$ be operad maps $f,b$, $t:D\to O$ a fibration of operads in the sense of OP2, and $F$ an $A$-algebra in $D$ over $O$. Use strict presentations over $O$ as in K2. An extension is a $P$-algebra $G$ over $O$ with a transformation $\eta:F\to Gf$ over $O$. For each object $Y$ in $P$ set
+
+$$
+I_Y=A\times_P (P_{\mathrm{act}})_{/Y}\simeq W_P(A)_Y.
+$$
+
+The second description follows from E3. A triangle between labels automatically has active source leg. In the quasicategory model the slice over $Y$ maps by a right fibration to $P_{\mathrm{act}}$ by dual HTT 2.1.2.1, and the fiber product can equally be taken with $A_{\mathrm{act}}$ over $P_{\mathrm{act}}$. Indeed all vertical legs are active and all equivalences are active. This computes the derived category above by K2 and V1–V4.
+
+Use the cone on $I_Y$ with legs
+
+$$
+Fx\to Gfx\to GY,\qquad a:fx\to Y.
+$$
+
+The arrows are $\eta_x$ and $G(a)$. Its base cone has legs $ba$. Coherence is induced by evaluation of the label and composition of transformations. Call the extension operadic left Kan if these cones are operadic $t$-colimits. We specify the precise test. Given an active cone in $D$, append any fixed tuple $d$ by concatenation including the empty tuple. On active categories concatenation is the block sum coming from the absolute envelope (K7 at $B$, HA 2.2.4.5–8). It commutes with operad maps by E2. For each color $z$ of $D$ take the space of active cocones from the **whole enlarged cone** to $z$. Restrict to the enlarged diagram before the apex, remembering the whole cocone after applying $t$. Require equivalence onto the pullback of the latter two spaces over the base cocone space on the diagram. Thus the test fixes the continuation downstairs, with its compatibility homotopies.
+
+This is the derived reading of HA 3.1.1.2. In that definition one first uses the undercategories in the active categories and restricts apices to colors. Restriction of the relative undercategory comparison is a left fibration by HTT 2.1.2.1, since $t$ on active categories is inner fibrant as a map (an inner filler has active edges by closure under composition). The restriction to colors is by pullback. The undercategories over the possible apices are left fibrations, as is the relative restriction to base data with the apex retained, by the same lemma. Hence the pullbacks compute the desired cocone comparisons. Fiberwise equivalence over the category of colors detects equivalence for left fibrations by the transport comparison, and a left fibration which is a categorical equivalence is a trivial fibration by dual HTT 3.3.1.7. This recovers the trivial fibration test. V1–V3 compare cones and their fixed-apex spaces. In particular the extra tuple test is part of the definition.
+
+**Theorem.** Such an extension exists exactly when for each color $Y$ the active diagram $(x,a)\mapsto Fx$ admits an operadic $t$-colimit lifting the specified base cone. For any solution, composition with $\eta$ gives, for every $P$-algebra $H$ over $O$,
+
+$$
+\mathrm{Map}_{\mathrm{Alg}_{P/O}(D)}(G,H)\ \simeq\ \mathrm{Map}_{\mathrm{Alg}_{A/O}(D)}(F,Hf).
+$$
+
+On the full category of $F$ passing the test, the construction is functorial with its unit. If every $F$ passes it gives a left adjoint to restriction.
+
+**Proof and imported inputs.** Use the cylinder obtained from $A\times[1]$ by gluing the end $A\times\{1\}$ to $P$ along $f$. In simplicial sets fill mixed inner horns over $O\times[1]$ to obtain $M$, leaving the full ends fixed. Mixed horns have a mixed missing face and mapping to the base gives fillers since it is a category in the quasicategorical sense. Here a mixed simplex meets both ends. This gives an inner anodyne inclusion and a quasicategory, since the ends already fill inner horns. There is a retraction to $P$ in the categorical sense and a transformation of the identity to inclusion after retraction, constant at the end. On the cylinder they are collapse via $f$ and maximum on the interval. They extend up to coherent equivalence by the cartesian quasicategory model comparison of V1, since restriction on functor categories along the inclusion is a trivial fibration for a fibrant target. The retraction can also be extended over $O$ by first making the horn attachments over $P\times[1]$ using the collapse. Retraction applied to the transformation is equivalent to identity by restriction back to the cylinder.
+
+Consequently maps from $x$ at the start to $Y$ at the end identify with maps $fx\to Y$ by retraction, with inverse precomposition by the displayed time edge at $x$. One composite is identity by collapse, the other by naturality and constancy at the end. This works over the pointed base and is natural in both variables. Thus the active incoming category from the start is exactly $I_Y$, with the indicated cone. One may see this by the map on slices induced by retraction, which is an equivalence on the spaces over every $x$ of the two right fibrations over $A_{\mathrm{act}}$.
+
+Use HA 3.1.3.15 and the cylinder construction in the proof of 3.1.3.3 for the correspondence convention. Concretely the projection to $B\times[1]$ is a categorical fibration since the base is an ordinary nerve and isomorphisms lift in the ends. The inert lifts in either end remain universal, as a mixed continuation is calculated in $P$ and $f$ preserves inert arrows. The relative projection cones of HA 2.3.2.10 give K1's mapping products at each fixed arrow in this ordinary base, using $fx$ for a mixed start. There are no arrows backwards and tuple realization holds in the ends. Inert arrows of the family are exactly the inert arrows in each end. Thus the map to $O$ given by $b$ after collapse is a family map. Restricting family maps to the cylinder identifies their category over $O$ with the category of triples $(F,G,\eta)$. Indeed restriction is a categorical equivalence by the inner anodyne inclusion and categorical fibrancy of $t$, and the cylinder pushout gives the comma category with the two endpoints constrained to be algebras. The arrow evaluation to endpoints is a categorical fibration by cartesian closure of the model structure. The algebra restrictions are full, imposing no condition on transformations.
+
+Now invoke HA 3.1.2.3(A) for this correspondence with the given initial map $F$ and base family. It supplies exactly the existence equivalence for colors. To see directly the passage to arbitrary $Y$, K7 identifies $I_Y$ with the product of the indices for the output colors. The cone of a triple is the block concatenation of the component cones over this product. This follows by projecting each label to an output, extracting its inputs and using naturality of $\eta$ on the extracting arrows, then applying K3 to assemble the projected operations. HA 3.1.1.8 applies to finitely many operadic colimits with independent indexing variables, including zero factors. This step does not use an assertion about diagonals.
+
+For clarity we derive the mapping assertion from the boundary lifting input HA 3.1.3.16. If the source triple $T$ is an operadic left Kan extension, restriction to the start induces an equivalence from maps $T\to T'$ to maps of their starts for any target triple. In right mapping simplicial sets an $m$-simplex is a simplex of dimension $m+1$ constant at $T$ on the first $m+1$ vertices and ending at $T'$. A boundary lifting problem therefore specifies the full boundary in dimension $m+1$, including the constant face and, at dimension one, both endpoints. The initial vertex is $T$, the start simplex is prescribed, and the base is the given family constant in the parameter. All prescribed faces are maps of generalized operads because their vertices are family maps and the parameter ordinal has only identity equivalences. The lemma gives the filler. This proves a trivial fibration on right mapping spaces. Apply it to $T'=(Hf,H,1)$. A map into this triple consists of a map $v:G\to H$ and a map of starts together with a path to $(vf)\eta$. Forgetting the latter map and path is an equivalence. This proves exactly the displayed comparison, in agreement with HA 3.1.3.2–3.
+
+Between two solution triples the same argument gives full faithfulness of restriction. Its essential image was just computed. An inverse on that full image followed by end evaluation supplies the functor and the cylinder supplies the natural unit. Equivalently the universal elements determine the inverse with contractible choice, including transformations. If two successive such constructions and the one for the composite exist, the two resulting pairs agree up to equivalence with the composite unit. Indeed apply the mapping equivalence twice and use uniqueness of a representing element with its universal map. This last assertion assumes the indicated existence, and uses no transitivity result for arbitrary correspondences.
+
+## E6. Exact calculation by transport
+
+Suppose now $t$ is fully cocartesian. The pullback $b^*D\to P$ is $P$-monoidal by K4. Apply E1 to $F$ over $P$ to get $\bar F$. For a color $Y$ the diagram to be tested in $D_{bY}$ is
+
+$$
+L_Y=\bar F|_{I_Y},\qquad L_Y(x,a)=(ba)_!Fx.
+$$
+
+An extension exists precisely when each $L_Y$ has a colimit whose cone is preserved by all functors
+
+$$
+D_{bY}\longrightarrow D_Z,\qquad c\longmapsto m_!(c,d)
+$$
+
+for every extra tuple $d$ of $D$, color $Z$ of $O$ and operation $m:(bY,td)\to Z$. The value $GY$ is then that colimit. For an existing pair use the actual cone $L_Y\to GY$ obtained by factoring the legs of E5. Its component at the identity label gives the unit at any color $x$ with $Y=fx$, using the identity transport comparison.
+
+Indeed the universal arrows used in E1 give a natural transformation from the incoming diagram to $L_Y$ over the specified base cone legs. A cone with given apex above $bY$ and given base cone is equivalent to an ordinary cone on $L_Y$ in the fiber. This follows by factoring the transformation through those universal arrows in the diagram category. Explicitly, a square to the identity arrow of the apex with prescribed start leg and base square has contractible space of end comparisons by the E1 precomposition argument, also with the diagram parameter. The resulting transformation of cones is universal pointwise and identity at the apex. HA 3.1.1.15(2) identifies the operadic tests on the two cones. Its hypotheses use full transport and the equivalence at the apex. HA 3.1.1.16 now gives precisely the displayed continuations for the fiber cone. Taking empty $d$ and $m$ identity includes the ordinary colimit. Conversely the given preserved cone supplies an operadic colimit by these same two results, and E5 glues. These calculations test the chosen cones and are invariant under equivalence. For instance, the structure map at $\alpha:(Y_j)\to Y$ is obtained from the cocone on the product of the $I_{Y_j}$ by composing labels with $\alpha$. Indeed the object at a tuple of labels after transport is $(b\alpha)_!(L_{Y_j})_j$ by strong preservation. Its composite to $GY$ agrees with the one through the $GY_j$ by naturality of the unit and composition in $G$. The latter cone into $(b\alpha)_!(GY_j)_j$ is colimiting by varying one coordinate at a time with the others fixed. To justify iteration, maps out give iterated limits of spaces, which are the limit over the product by currying cones. This identifies the structure map uniquely with its comparisons, including nullary substitution.
+
+It suffices that color fibers admit all $\kappa$-small colimits and operations preserve these separately. The indices are $\kappa$-small by their expression through $A,P$, irrespective of the bound on $D$. The local test is finer. It also shows that a strong functor over $O$ preserving the actual fiber colimit cones carries these extensions to extensions if their images still pass the continuation tests in the new target. Other extra objects in the new target must be included.
+
+**A boundary.** Take $A$ the operad with no colors (just the empty tuple), $P$ the unit unary operad, $O=B$, and $D$ maximum on $0<1$ with unit zero. The incoming category at the unique color is empty since $P$ has no constants. The ordinary colimit is zero but adjoining one and folding gives one, which is not initial. Thus the ordinary colimit recipe does not give an operadic extension. Even the abstract left adjoint exists here, since a $P$-algebra just chooses a color with its identity and an $A$-algebra has no data. This distinguishes the mapping property alone from the operadic Kan condition.
+
+## E7. Base change for the Kan formula
+
+For $u:Q\to P$ let $A'=A\times_P Q$, with $F'$ the restriction of $F$. Use the same $O,D,t$ as E6. At each color $Y$ of $Q$ the new diagram is the old $L_{uY}$ precomposed by the fiber comparison $k_u$ of E3. This follows on all arrows by E1 naturality. If $(G,\eta)$ exists, its restriction with the induced unit is an operadic left Kan extension exactly when the pulled-back cones are still colimits after the E6 continuations. In particular this holds if the index comparisons are final, meaning restriction leaves limits of space-valued contravariant diagrams unchanged. Apply this definition to maps from the continued diagrams to any test object. Equivalences of E3 suffice. When both extensions exist the canonical map from the new extension to the restricted old one is induced by the unit via E5. It is invertible exactly when the uncontinued pulled-back cones are colimits, since it is the usual comparison out of each colimit and equivalences of algebras are detected at colors by K1 and inert naturality.
+
+For a failure take $P=O=B$, $A=Q$ the unit unary operad with both maps to $B$, $D$ minimum on $0<1$ with unit one and $F$ at zero. The tensor preserves all joins separately. The color index downstairs includes the nullary label with value one, so its join is one. In the pullback only unary identity operations occur and at the color the index has just the singleton identity up to equivalence. Indeed the unit unary operad over $B$ is the wide subcategory of inert maps and is closed under equivalences, so its self-pullback over $B$ is equivalent to itself. The new value is zero. This gives the noninvertible comparison $0\to1$ with both extensions defined.
+
+Only the extension along a map and its explicit base change are used here. The correspondence gluing and boundary filling are inputs from HA. Neither ordinary left Kan extension on the entire envelope nor unrestricted preservation by active transport is assumed.
